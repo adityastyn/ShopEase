@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase — Shop smarter</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛍️</text></svg>">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">🛍️ <span>Shop</span>Ease</a>
+    <div class="search">
+      <input id="search" type="search" placeholder="Search products, e.g. keyboard" aria-label="Search products">
+    </div>
+    <button id="cartBtn" class="cart-btn" aria-label="Open cart">🛒 Cart <span id="cartCount" class="badge">0</span></button>
+  </header>
+
+  <section class="hero">
+    <h1>Everything you need, delivered with ease.</h1>
+    <p>Free shipping on orders above ₹999 · Secure simulated checkout</p>
+  </section>
+
+  <main class="container">
+    <div class="toolbar">
+      <div id="categories" class="chips" role="tablist"></div>
+      <select id="sort" aria-label="Sort products">
+        <option value="">Sort: Featured</option>
+        <option value="price-asc">Price: Low to High</option>
+        <option value="price-desc">Price: High to Low</option>
+        <option value="rating">Top Rated</option>
+      </select>
+    </div>
+    <p id="resultInfo" class="muted"></p>
+    <div id="grid" class="grid"></div>
+  </main>
+
+  <aside id="drawer" class="drawer" aria-hidden="true">
+    <div class="drawer-head">
+      <h2 id="drawerTitle">Your Cart</h2>
+      <button id="closeDrawer" class="icon-btn" aria-label="Close">✕</button>
+    </div>
+    <div id="drawerBody" class="drawer-body"></div>
+  </aside>
+  <div id="overlay" class="overlay"></div>
+  <div id="toast" class="toast"></div>
+
+  <footer class="footer">
+    <div>ShopEase · Essentials in Cloud and DevOps project by Aditya Satyanarayanan (RA2311003011659) &amp; Chirag Khodiyar (RA2311003011664)</div>
+    <div id="deployInfo" class="deploy">Deployment: …</div>
+  </footer>
+  <script src="/app.js"></script>
+</body>
+</html>

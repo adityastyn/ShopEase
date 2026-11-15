@@ -1,0 +1,17 @@
+[
+  { "id": "p101", "name": "Wireless Earbuds Pro", "category": "Electronics", "price": 2499, "rating": 4.5, "stock": 25, "icon": "🎧", "description": "Active noise cancellation, 30-hour battery and fast USB-C charging." },
+  { "id": "p102", "name": "Smart Fitness Watch", "category": "Electronics", "price": 3999, "rating": 4.3, "stock": 18, "icon": "⌚", "description": "Heart-rate, SpO2 and sleep tracking with a bright AMOLED display." },
+  { "id": "p103", "name": "Portable Bluetooth Speaker", "category": "Electronics", "price": 1799, "rating": 4.4, "stock": 30, "icon": "🔊", "description": "Waterproof speaker with deep bass and 12 hours of playback." },
+  { "id": "p104", "name": "Mechanical Keyboard", "category": "Electronics", "price": 3299, "rating": 4.6, "stock": 12, "icon": "⌨️", "description": "Hot-swappable switches, RGB backlight and an aluminium frame." },
+  { "id": "p201", "name": "Classic Denim Jacket", "category": "Fashion", "price": 1899, "rating": 4.2, "stock": 20, "icon": "🧥", "description": "Timeless washed-blue denim jacket with a relaxed fit." },
+  { "id": "p202", "name": "Running Sneakers", "category": "Fashion", "price": 2799, "rating": 4.5, "stock": 15, "icon": "👟", "description": "Lightweight mesh sneakers with cushioned soles for daily runs." },
+  { "id": "p203", "name": "Leather Wallet", "category": "Fashion", "price": 699, "rating": 4.1, "stock": 40, "icon": "👛", "description": "Slim genuine-leather wallet with RFID protection." },
+  { "id": "p301", "name": "Ceramic Coffee Mug Set", "category": "Home & Kitchen", "price": 599, "rating": 4.4, "stock": 35, "icon": "☕", "description": "Set of four hand-glazed 350 ml mugs, microwave safe." },
+  { "id": "p302", "name": "Indoor Plant Pot", "category": "Home & Kitchen", "price": 449, "rating": 4.0, "stock": 50, "icon": "🪴", "description": "Minimal matte planter with drainage tray, ideal for desks." },
+  { "id": "p303", "name": "LED Desk Lamp", "category": "Home & Kitchen", "price": 1299, "rating": 4.6, "stock": 22, "icon": "💡", "description": "Dimmable eye-care lamp with three colour temperatures." },
+  { "id": "p401", "name": "Cloud Computing Handbook", "category": "Books", "price": 899, "rating": 4.7, "stock": 28, "icon": "📘", "description": "A practical guide to AWS, containers and cloud architecture." },
+  { "id": "p402", "name": "DevOps in Practice", "category": "Books", "price": 799, "rating": 4.6, "stock": 26, "icon": "📗", "description": "CI/CD, Git workflows, Jenkins pipelines and Docker explained." },
+  { "id": "p501", "name": "Yoga Mat", "category": "Sports", "price": 999, "rating": 4.3, "stock": 33, "icon": "🧘", "description": "6 mm anti-slip mat with a carry strap." },
+  { "id": "p502", "name": "Cricket Bat", "category": "Sports", "price": 2199, "rating": 4.4, "stock": 10, "icon": "🏏", "description": "Kashmir willow bat with a cushioned grip for club play." },
+  { "id": "p503", "name": "Stainless Water Bottle", "category": "Sports", "price": 549, "rating": 4.5, "stock": 60, "icon": "🥤", "description": "Insulated 1 litre bottle that keeps drinks cold for 24 hours." }
+]
