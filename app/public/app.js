@@ -168,7 +168,7 @@ function render(view) {
   if (view === 'cart') {
     $('#drawerTitle').textContent = 'Your cart';
     if (!lines.length) {
-      body.innerHTML = '<div class="empty-cart"><span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span><strong>Your cart is empty</strong>Tap the + on any product to add it here.</div>';
+      body.innerHTML = '<div class="empty-cart"><span class="empty-mark" aria-hidden="true"><i></i><i></i><i></i></span><strong>Your cart is empty</strong>Tap the + on any product to add it here.</div>';
       foot.innerHTML = '<button class="btn btn-ghost btn-block" data-close>Keep shopping</button>';
       return;
     }
@@ -233,16 +233,6 @@ async function placeOrder(form) {
   } catch { $('#formError').textContent = 'Could not reach the store. Check your connection and place the order again.'; btn.disabled = false; }
 }
 
-async function loadDeployInfo() {
-  try {
-    const h = await (await fetch('/health')).json();
-    const colors = { blue: '#8FB3FF', green: '#A8D5A2' };
-    $('#deployInfo').innerHTML =
-      `<span class="pill"><span class="dot" style="background:${colors[h.color] || '#C9B8FF'}"></span>Live on ${esc(h.color)}</span>` +
-      `<span class="pill">${esc(h.version)}</span>` +
-      `<span class="pill">Health ${esc(h.status)}</span>`;
-  } catch { $('#deployInfo').innerHTML = '<span class="pill">Health unknown</span>'; }
-}
 
 /* ---------- Events ---------- */
 document.addEventListener('click', e => {
@@ -268,4 +258,4 @@ let debounce;
 $('#search').addEventListener('input', e => { clearTimeout(debounce); debounce = setTimeout(() => { state.q = e.target.value.trim(); loadProducts(); }, 250); });
 $('#sort').onchange = e => { state.sort = e.target.value; loadProducts(); };
 
-saveCart(); init(); loadDeployInfo();
+saveCart(); init();

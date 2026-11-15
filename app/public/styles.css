@@ -47,10 +47,9 @@ button { cursor: pointer; }
 .logo-mark i:nth-child(3) { left: 8px; bottom: 0; background: var(--fashion); }
 .search { flex: 1; max-width: 560px; position: relative; display: flex; align-items: center; }
 .search svg { position: absolute; left: 18px; width: 19px; height: 19px; color: var(--muted); pointer-events: none; }
-.search input { width: 100%; height: 48px; padding: 0 48px 0 50px; border: 1.5px solid transparent; border-radius: var(--r-pill); background: var(--surface); font-size: .98rem; transition: border-color .15s, background .15s; }
+.search input { width: 100%; height: 48px; padding: 0 var(--s5) 0 50px; border: 1.5px solid transparent; border-radius: var(--r-pill); background: var(--surface); font-size: .98rem; transition: border-color .15s, background .15s; }
 .search input:focus { outline: none; background: var(--white); border-color: var(--ink); }
 .search input::placeholder { color: #8E8EA6; }
-.search kbd { position: absolute; right: 14px; font-family: var(--body); font-size: .78rem; color: var(--muted); border: 1px solid var(--line); background: var(--white); border-radius: 6px; padding: 1px 7px; }
 .cart-btn { margin-left: auto; display: flex; align-items: center; gap: var(--s2); height: 48px; padding: 0 var(--s4) 0 var(--s5); border: 0; border-radius: var(--r-pill); background: var(--ink); color: var(--white); font-weight: 600; transition: background .15s; }
 .cart-btn:hover { background: var(--ink-2); }
 .cart-btn svg { width: 21px; height: 21px; }
@@ -187,7 +186,11 @@ button { cursor: pointer; }
 .order-id { display: inline-block; margin: var(--s4) 0; padding: var(--s2) var(--s5); background: var(--surface); border-radius: var(--r-pill); font-weight: 700; letter-spacing: .06em; }
 
 .empty-cart { text-align: center; padding: var(--s8) 0; color: var(--muted); }
-.empty-cart .logo-mark { margin: 0 auto var(--s6); transform: scale(1.8); }
+.empty-mark { position: relative; display: block; width: 72px; height: 68px; margin: 0 auto var(--s5); }
+.empty-mark i { position: absolute; width: 38px; height: 38px; border-radius: 50%; mix-blend-mode: multiply; }
+.empty-mark i:nth-child(1) { left: 0; top: 0; background: var(--books); }
+.empty-mark i:nth-child(2) { right: 0; top: 0; background: var(--electronics); }
+.empty-mark i:nth-child(3) { left: 17px; bottom: 0; background: var(--fashion); }
 .empty-cart strong { display: block; color: var(--ink); font-family: var(--display); font-weight: 600; font-size: 1.2rem; letter-spacing: -0.03em; margin-bottom: var(--s2); }
 
 .toast { position: fixed; left: 50%; bottom: var(--s6); transform: translate(-50%, 24px); opacity: 0; visibility: hidden; background: var(--ink); color: var(--white); padding: var(--s3) var(--s5); border-radius: var(--r-pill); font-weight: 500; z-index: 60; transition: transform .25s, opacity .2s, visibility 0s linear .25s; }
@@ -212,7 +215,7 @@ button { cursor: pointer; }
 @media (max-width: 640px) {
   .header-inner { flex-wrap: wrap; gap: var(--s3); padding-top: var(--s3); padding-bottom: var(--s3); }
   .search { order: 3; flex-basis: 100%; max-width: none; }
-  .search kbd, .cart-label { display: none; }
+  .cart-label { display: none; }
   .cart-btn { padding: 0 var(--s3) 0 var(--s4); }
   .hero { padding-bottom: var(--s7); }
   .featured { padding: var(--s5); min-height: 0; }
