@@ -5,6 +5,16 @@
 
 ShopEase is an e-commerce web app (product browsing, search, category filter, sorting, cart, simulated checkout). Every `git push` to GitHub automatically tests, containerises and deploys it to AWS EC2 using **Jenkins** and **Docker**. An **Nginx** reverse proxy does **Blue-Green deployment**, so updates go live with zero downtime.
 
+## Live deployment (AWS Academy Learner Lab)
+
+| | URL |
+|---|---|
+| Storefront | http://100.61.246.236:8081/ (also on port 80) |
+| Jenkins | http://100.61.246.236:8080/job/ShopEase-CI-CD/ |
+| Health | http://100.61.246.236:8081/health |
+
+The server is EC2 `t3.medium` (Ubuntu 24.04) with an Elastic IP. It was launched from AWS CloudShell. The security group allows 22, 80, 8080 and 8081.
+
 ## Architecture
 
 ```
@@ -59,7 +69,7 @@ docker build -t shopease app && docker run -p 3000:3000 shopease
 
 ## Deploy on AWS Academy Learner Lab
 
-1. Start Lab → AWS Console → EC2 → **Launch instance**: Ubuntu Server 24.04, **t3.medium**, 20 GB disk, a key pair, and a security group allowing **22, 80, 8080**.
+1. Start Lab → AWS Console → EC2 → **Launch instance**: Ubuntu Server 24.04, **t3.medium**, 20 GB disk, a key pair, and a security group allowing **22, 80, 8080, 8081**.
 2. Under *Advanced details → User data*, paste `infra/ec2-user-data.sh`.
 3. Wait about 5–7 minutes. Jenkins starts at `http://<public-ip>:8080`, and the first pipeline build runs on its own.
 4. The app is served at `http://<public-ip>/`. The page footer shows the live environment (blue or green) and the build number.

@@ -3,51 +3,94 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ShopEase — Shop smarter</title>
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛍️</text></svg>">
+  <title>ShopEase — good things for every day</title>
+  <meta name="description" content="ShopEase: electronics, fashion, home, books and sports gear with a simple, transparent checkout.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='18' fill='%231B1B3A'/><circle cx='24' cy='26' r='9' fill='%23FFD36E'/><circle cx='40' cy='26' r='9' fill='%238FB3FF'/><circle cx='32' cy='40' r='9' fill='%23FFB3C1'/></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;600;700&family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
-  <header class="topbar">
-    <a class="brand" href="/">🛍️ <span>Shop</span>Ease</a>
-    <div class="search">
-      <input id="search" type="search" placeholder="Search products, e.g. keyboard" aria-label="Search products">
+  <a class="skip" href="#catalogue">Skip to products</a>
+
+  <header class="header">
+    <div class="header-inner">
+      <a class="logo" href="/" aria-label="ShopEase home">
+        <span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>ShopEase</span>
+      </a>
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" fill="none"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <input id="search" type="search" placeholder="Search headphones, books, yoga mats" aria-label="Search products" autocomplete="off">
+        <kbd aria-hidden="true">/</kbd>
+      </label>
+      <button id="cartBtn" class="cart-btn" aria-label="Open cart">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 8h12l-1 12H7z" stroke="currentColor" stroke-width="1.9" fill="none" stroke-linejoin="round"/><path d="M9 8V7a3 3 0 0 1 6 0v1" stroke="currentColor" stroke-width="1.9" fill="none"/></svg>
+        <span class="cart-label">Cart</span>
+        <span id="cartCount" class="cart-count">0</span>
+      </button>
     </div>
-    <button id="cartBtn" class="cart-btn" aria-label="Open cart">🛒 Cart <span id="cartCount" class="badge">0</span></button>
+    <nav class="aisles" aria-label="Categories">
+      <div id="categories" class="aisles-inner"></div>
+    </nav>
   </header>
 
-  <section class="hero">
-    <h1>Everything you need, delivered with ease.</h1>
-    <p>Free shipping on orders above ₹999 · Secure simulated checkout</p>
-  </section>
+  <main>
+    <section class="hero" aria-labelledby="heroTitle">
+      <div class="hero-copy">
+        <h1 id="heroTitle">Good things for every&nbsp;day.</h1>
+        <p class="lede">Headphones, sneakers, desk lamps and bestselling books, picked for value and delivered free on orders over ₹999.</p>
+        <ul class="promises">
+          <li><span class="promise-dot" style="--c:var(--electronics)"></span>Free delivery over ₹999</li>
+          <li><span class="promise-dot" style="--c:var(--home)"></span>GST shown before you pay</li>
+          <li><span class="promise-dot" style="--c:var(--books)"></span>Checkout in under a minute</li>
+        </ul>
+      </div>
+      <div id="featured" class="featured" aria-label="Today's pick"></div>
+    </section>
 
-  <main class="container">
-    <div class="toolbar">
-      <div id="categories" class="chips" role="tablist"></div>
-      <select id="sort" aria-label="Sort products">
-        <option value="">Sort: Featured</option>
-        <option value="price-asc">Price: Low to High</option>
-        <option value="price-desc">Price: High to Low</option>
-        <option value="rating">Top Rated</option>
-      </select>
-    </div>
-    <p id="resultInfo" class="muted"></p>
-    <div id="grid" class="grid"></div>
+    <section id="catalogue" class="catalogue" aria-live="polite">
+      <div class="toolbar">
+        <h2 id="resultInfo" class="result-info">Shop by aisle</h2>
+        <label class="sort">
+          <span>Sort</span>
+          <select id="sort">
+            <option value="">Featured</option>
+            <option value="price-asc">Price: low to high</option>
+            <option value="price-desc">Price: high to low</option>
+            <option value="rating">Customer rating</option>
+          </select>
+        </label>
+      </div>
+      <div id="grid"></div>
+    </section>
   </main>
 
-  <aside id="drawer" class="drawer" aria-hidden="true">
+  <aside id="drawer" class="drawer" aria-hidden="true" aria-labelledby="drawerTitle" role="dialog">
     <div class="drawer-head">
-      <h2 id="drawerTitle">Your Cart</h2>
-      <button id="closeDrawer" class="icon-btn" aria-label="Close">✕</button>
+      <h2 id="drawerTitle">Your cart</h2>
+      <button id="closeDrawer" class="icon-btn" aria-label="Close cart">
+        <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
     </div>
     <div id="drawerBody" class="drawer-body"></div>
+    <div id="drawerFoot" class="drawer-foot"></div>
   </aside>
   <div id="overlay" class="overlay"></div>
-  <div id="toast" class="toast"></div>
+  <div id="toast" class="toast" role="status"></div>
 
   <footer class="footer">
-    <div>ShopEase · Essentials in Cloud and DevOps project by Aditya Satyanarayanan (RA2311003011659) &amp; Chirag Khodiyar (RA2311003011664)</div>
-    <div id="deployInfo" class="deploy">Deployment: …</div>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <div>
+          <strong>ShopEase</strong>
+          <p>An Essentials in Cloud and DevOps project by Aditya Satyanarayanan (RA2311003011659) and Chirag Khodiyar (RA2311003011664). Built with Git, Jenkins, Docker and AWS.</p>
+        </div>
+      </div>
+      <div id="deployInfo" class="deploy" aria-label="Live deployment"></div>
+    </div>
   </footer>
   <script src="/app.js"></script>
 </body>
