@@ -8,6 +8,6 @@
     "test": "node --test tests/*.test.js"
   },
   "engines": { "node": ">=20" },
-  "author": "Aditya Satyanarayanan (RA2311003011659), Chirag Khodiyar (RA2311003011664)",
+  "author": "Aditya Satyanarayanan, Chirag Khodiyar",
   "license": "MIT"
 }

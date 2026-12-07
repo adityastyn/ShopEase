@@ -48,7 +48,7 @@ chmod 600 /var/lib/jenkins/secrets/shopease-admin.txt
 
 cat > /var/lib/jenkins/casc.yaml <<EOF
 jenkins:
-  systemMessage: "ShopEase CI/CD - Essentials in Cloud and DevOps | Aditya Satyanarayanan (RA2311003011659) & Chirag Khodiyar (RA2311003011664)"
+  systemMessage: "ShopEase CI/CD | Aditya Satyanarayanan & Chirag Khodiyar"
   numExecutors: 2
   securityRealm:
     local:

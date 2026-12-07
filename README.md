@@ -15,8 +15,7 @@
 ---
 
 <!-- body -->
-**Subject:** Essentials in Cloud and DevOps
-**Team:** Aditya Satyanarayanan (RA2311003011659) · Chirag Khodiyar (RA2311003011664)
+**Team:** Aditya Satyanarayanan · Chirag Khodiyar
 
 ShopEase is an e-commerce web app (product browsing, search, category filter, sorting, cart, simulated checkout). Every `git push` to GitHub automatically tests, containerises and deploys it to AWS EC2 using **Jenkins** and **Docker**. An **Nginx** reverse proxy does **Blue-Green deployment**, so updates go live with zero downtime.
 

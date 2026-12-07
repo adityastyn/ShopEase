@@ -24,7 +24,7 @@ try {
   git add -A
   git diff --cached --quiet
   if ($LASTEXITCODE -ne 0) {
-    git commit -q -m $Message -m "Team: Aditya Satyanarayanan (RA2311003011659), Chirag Khodiyar (RA2311003011664)"
+    git commit -q -m $Message -m "Team: Aditya Satyanarayanan, Chirag Khodiyar"
   }
   $b = [Convert]::ToBase64String([Text.Encoding]::ASCII.GetBytes("${user}:$token"))
   git -c http.extraHeader="Authorization: Basic $b" push -q -u "https://github.com/$user/ShopEase.git" main 2>&1 | Out-Null

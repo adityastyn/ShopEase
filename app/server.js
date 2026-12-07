@@ -1,5 +1,5 @@
 // ShopEase - lightweight e-commerce server (zero external dependencies)
-// Team: Aditya Satyanarayanan (RA2311003011659), Chirag Khodiyar (RA2311003011664)
+// Team: Aditya Satyanarayanan, Chirag Khodiyar
 'use strict';
 
 const http = require('http');
