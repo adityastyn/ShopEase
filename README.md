@@ -1,5 +1,20 @@
-# ShopEase — Cloud-Based E-Commerce Application with Automated CI/CD (AWS · Git · Jenkins · Docker)
+<p align="center">
+  <a href="https://adityastyn-portfolio.vercel.app/#/projects"><img src=".github/assets/banner.svg" alt="ShopEase" width="100%"></a>
+</p>
 
+<p align="center">
+  <img src=".github/assets/stack.svg" alt="AWS EC2 · Jenkins · Docker · Nginx · Node.js · Bash" height="36">
+</p>
+
+<p align="center">
+  <b>ShopEase</b> — Cloud-native e-commerce app with automated CI/CD on AWS EC2: Git, Jenkins, Docker and Nginx blue-green deploys.
+  <br><br>
+  <a href="https://adityastyn-portfolio.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="https://github.com/adityastyn"><b>GitHub</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/aditya-satyanarayanan"><b>LinkedIn</b></a>
+</p>
+
+---
+
+<!-- body -->
 **Subject:** Essentials in Cloud and DevOps
 **Team:** Aditya Satyanarayanan (RA2311003011659) · Chirag Khodiyar (RA2311003011664)
 
@@ -82,3 +97,10 @@ docker build -t shopease app && docker run -p 3000:3000 shopease
 2. Make any change (e.g. edit the hero text in `app/public/index.html`), then commit and push.
 3. Jenkins builds, deploys to **green**, health-checks it, switches Nginx and verifies. The footer now shows `env: green · build: build-2`, and the site never went down.
 4. Rollback on the server: `sudo -u jenkins bash /opt/shopease-src/deploy/bluegreen.sh rollback`.
+<!-- /body -->
+
+---
+
+<p align="center">
+  <a href="https://adityastyn-portfolio.vercel.app"><img src=".github/assets/footer.svg" alt="Aditya Satyanarayanan · portfolio" width="100%"></a>
+</p>
